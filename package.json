@@ -1,0 +1,12 @@
+{
+  "name": "ashfal-server",
+  "version": "0.4.0",
+  "description": "Servidor autoritativo del mundo compartido de Ashfal (sin dependencias)",
+  "main": "server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "build-engine": "node build-engine.js",
+    "test": "node t_server.js && node t_daily.js && node t_auth.js && node t_conc.js && node fuzz.js"
+  }
+}
